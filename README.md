@@ -4,6 +4,7 @@
 ## Available Kernels
 
 - Non-Competitive Kernels (no proper benchmarking) `non_competitive_kernels/`
+
 | Kernel | Filename |
 | :--- | :--- |
 | **BFS** | `bfs.cu` |
