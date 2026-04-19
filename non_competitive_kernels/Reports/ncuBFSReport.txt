@@ -1,0 +1,291 @@
+==PROF== Connected to process 16643 (/home/suriyaa/dev/gpuComputing/bfs.o)
+==PROF== Profiling "bfsKernel" - 0: 0%....50%....100% - 8 passes
+is next wave iterable = 1
+==PROF== Profiling "bfsKernel" - 1: 0%....50%....100% - 8 passes
+is next wave iterable = 1
+==PROF== Profiling "bfsKernel" - 2: 0%....50%....100% - 8 passes
+is next wave iterable = 0
+distance array 
+1 1 1 1 2 2 -1 
+distance 2 array 
+1 1 1 1 2 2 -1 
+==PROF== Disconnected from process 16643
+[16643] bfs.o@127.0.0.1
+  bfsKernel(long *, long *, long *, long *, long *, bool *, long, long, long) (1, 1, 1)x(1024, 1, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         6.95
+    SM Frequency                    Ghz         1.23
+    Elapsed Cycles                cycle        4,674
+    Memory Throughput                 %         0.97
+    DRAM Throughput                   %         0.97
+    Duration                         us         3.81
+    L1/TEX Cache Throughput           %         7.93
+    L2 Cache Throughput               %         0.95
+    SM Active Cycles              cycle       151.30
+    Compute (SM) Throughput           %         0.15
+    ----------------------- ----------- ------------
+
+    OPT   This kernel grid is too small to fill the available resources on this device, resulting in only 0.1 full      
+          waves across all SMs. Look at Launch Statistics for more details.                                             
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                 1,024
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                      1
+    Registers Per Thread             register/thread              26
+    Shared Memory Configuration Size           Kbyte            8.19
+    Driver Shared Memory Per Block       Kbyte/block            1.02
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              20
+    Stack Size                                                 1,024
+    Threads                                   thread           1,024
+    # TPCs                                                        10
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                0.05
+    -------------------------------- --------------- ---------------
+
+    OPT   Est. Speedup: 95%                                                                                             
+          The grid for this launch is configured to execute only 1 block, which is less than the GPU's 20               
+          multiprocessors. This can underutilize some multiprocessors. If you do not intend to execute this kernel      
+          concurrently with other workloads, consider reducing the block size to have at least one block per            
+          multiprocessor or increase the size of the grid to fully utilize the available hardware resources. See the    
+          Hardware Model (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-hw-model)            
+          description for more details on launch configurations.                                                        
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            2
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            1
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %        66.67
+    Achieved Occupancy                        %        17.97
+    Achieved Active Warps Per SM           warp         8.63
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 73.04%                                                                                    
+          The difference between calculated theoretical (66.7%) and measured achieved occupancy (18.0%) can be the      
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Local Speedup: 33.33%                                                                                    
+          The 8.00 theoretical warps per scheduler this kernel can issue according to its occupancy are below the       
+          hardware maximum of 12. This kernel's theoretical occupancy (66.7%) is limited by the number of warps within  
+          each block.                                                                                                   
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle          256
+    Total DRAM Elapsed Cycles        cycle       79,360
+    Average L1 Active Cycles         cycle       151.30
+    Total L1 Elapsed Cycles          cycle       90,720
+    Average L2 Active Cycles         cycle       382.67
+    Total L2 Elapsed Cycles          cycle       53,724
+    Average SM Active Cycles         cycle       151.30
+    Total SM Elapsed Cycles          cycle       90,720
+    Average SMSP Active Cycles       cycle        66.21
+    Total SMSP Elapsed Cycles        cycle      362,880
+    -------------------------- ----------- ------------
+
+  bfsKernel(long *, long *, long *, long *, long *, bool *, long, long, long) (1, 1, 1)x(1024, 1, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         6.94
+    SM Frequency                    Ghz         1.22
+    Elapsed Cycles                cycle        4,924
+    Memory Throughput                 %         0.99
+    DRAM Throughput                   %         0.99
+    Duration                         us         4.03
+    L1/TEX Cache Throughput           %         7.14
+    L2 Cache Throughput               %         0.90
+    SM Active Cycles              cycle       168.05
+    Compute (SM) Throughput           %         0.13
+    ----------------------- ----------- ------------
+
+    OPT   This kernel grid is too small to fill the available resources on this device, resulting in only 0.1 full      
+          waves across all SMs. Look at Launch Statistics for more details.                                             
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                 1,024
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                      1
+    Registers Per Thread             register/thread              26
+    Shared Memory Configuration Size           Kbyte            8.19
+    Driver Shared Memory Per Block       Kbyte/block            1.02
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              20
+    Stack Size                                                 1,024
+    Threads                                   thread           1,024
+    # TPCs                                                        10
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                0.05
+    -------------------------------- --------------- ---------------
+
+    OPT   Est. Speedup: 95%                                                                                             
+          The grid for this launch is configured to execute only 1 block, which is less than the GPU's 20               
+          multiprocessors. This can underutilize some multiprocessors. If you do not intend to execute this kernel      
+          concurrently with other workloads, consider reducing the block size to have at least one block per            
+          multiprocessor or increase the size of the grid to fully utilize the available hardware resources. See the    
+          Hardware Model (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-hw-model)            
+          description for more details on launch configurations.                                                        
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            2
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            1
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %        66.67
+    Achieved Occupancy                        %        15.56
+    Achieved Active Warps Per SM           warp         7.47
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 76.66%                                                                                    
+          The difference between calculated theoretical (66.7%) and measured achieved occupancy (15.6%) can be the      
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Local Speedup: 33.33%                                                                                    
+          The 8.00 theoretical warps per scheduler this kernel can issue according to its occupancy are below the       
+          hardware maximum of 12. This kernel's theoretical occupancy (66.7%) is limited by the number of warps within  
+          each block.                                                                                                   
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle       277.33
+    Total DRAM Elapsed Cycles        cycle       83,968
+    Average L1 Active Cycles         cycle       168.05
+    Total L1 Elapsed Cycles          cycle      101,990
+    Average L2 Active Cycles         cycle       411.67
+    Total L2 Elapsed Cycles          cycle       56,580
+    Average SM Active Cycles         cycle       168.05
+    Total SM Elapsed Cycles          cycle      101,990
+    Average SMSP Active Cycles       cycle        68.64
+    Total SMSP Elapsed Cycles        cycle      407,960
+    -------------------------- ----------- ------------
+
+  bfsKernel(long *, long *, long *, long *, long *, bool *, long, long, long) (1, 1, 1)x(1024, 1, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         6.88
+    SM Frequency                    Ghz         1.23
+    Elapsed Cycles                cycle        4,596
+    Memory Throughput                 %         0.99
+    DRAM Throughput                   %         0.99
+    Duration                         us         3.74
+    L1/TEX Cache Throughput           %         8.11
+    L2 Cache Throughput               %         0.94
+    SM Active Cycles              cycle       148.05
+    Compute (SM) Throughput           %         0.15
+    ----------------------- ----------- ------------
+
+    OPT   This kernel grid is too small to fill the available resources on this device, resulting in only 0.1 full      
+          waves across all SMs. Look at Launch Statistics for more details.                                             
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                 1,024
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                      1
+    Registers Per Thread             register/thread              26
+    Shared Memory Configuration Size           Kbyte            8.19
+    Driver Shared Memory Per Block       Kbyte/block            1.02
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              20
+    Stack Size                                                 1,024
+    Threads                                   thread           1,024
+    # TPCs                                                        10
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                0.05
+    -------------------------------- --------------- ---------------
+
+    OPT   Est. Speedup: 95%                                                                                             
+          The grid for this launch is configured to execute only 1 block, which is less than the GPU's 20               
+          multiprocessors. This can underutilize some multiprocessors. If you do not intend to execute this kernel      
+          concurrently with other workloads, consider reducing the block size to have at least one block per            
+          multiprocessor or increase the size of the grid to fully utilize the available hardware resources. See the    
+          Hardware Model (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-hw-model)            
+          description for more details on launch configurations.                                                        
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            2
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            1
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %        66.67
+    Achieved Occupancy                        %        17.36
+    Achieved Active Warps Per SM           warp         8.33
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 73.96%                                                                                    
+          The difference between calculated theoretical (66.7%) and measured achieved occupancy (17.4%) can be the      
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Local Speedup: 33.33%                                                                                    
+          The 8.00 theoretical warps per scheduler this kernel can issue according to its occupancy are below the       
+          hardware maximum of 12. This kernel's theoretical occupancy (66.7%) is limited by the number of warps within  
+          each block.                                                                                                   
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle          256
+    Total DRAM Elapsed Cycles        cycle       77,312
+    Average L1 Active Cycles         cycle       148.05
+    Total L1 Elapsed Cycles          cycle       90,510
+    Average L2 Active Cycles         cycle       447.42
+    Total L2 Elapsed Cycles          cycle       52,764
+    Average SM Active Cycles         cycle       148.05
+    Total SM Elapsed Cycles          cycle       90,510
+    Average SMSP Active Cycles       cycle        63.90
+    Total SMSP Elapsed Cycles        cycle      362,040
+    -------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 5.322%                                                                                          
+          One or more L2 Slices have a much lower number of active cycles than the average number of active cycles.     
+          Maximum instance value is 52.30% above the average, while the minimum instance value is 83.91% below the      
+          average.                                                                                                      
+
